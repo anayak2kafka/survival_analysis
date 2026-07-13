@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-13T03:21:02Z",
+  "_captured_run_id": "r_358f922d474c4d9fa03ab3a893427da7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.express (10 rows, 16 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

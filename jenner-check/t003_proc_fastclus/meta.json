@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_fastclus",
+  "source_file": "Project Program (2).sas",
+  "source_blob_sha": "435aba2be17d237b0f4637a75230254bc4c15b58",
+  "source_commit": "752f642a42721a7f507cd3f05902ac318c7218c3",
+  "notes": "Segmentation stage: PROC FASTCLUS maxclusters=6 over the income dummies, occupation flags, standardized contact counts, redemption flag, seasonal spend and product-mix percentages. External CSV replaced by a 12-row inline sample carrying exactly the VAR-statement columns; the clustering runs on their variable set as written."
+}

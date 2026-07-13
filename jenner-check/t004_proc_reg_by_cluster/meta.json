@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_reg_by_cluster",
+  "source_file": "Project Program (2).sas",
+  "source_blob_sha": "435aba2be17d237b0f4637a75230254bc4c15b58",
+  "source_commit": "752f642a42721a7f507cd3f05902ac318c7218c3",
+  "notes": "Price-elasticity stage: PROC SORT + PROC REG BY cluster model QTY on price/discount/WEB/sales_pcnt, with PROC MEANS BY cluster. External CSV replaced by a 16-row inline sample (8 rows per cluster) so each per-cluster fit is well conditioned; the sort, regression and means run BY cluster as written."
+}

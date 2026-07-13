@@ -1,0 +1,59 @@
+---------------------------  --------
+Number of Observations Read        18
+Number of Observations Used        18
+
+                     Response Profile                      
+  Probability modeled is logit_pcnt_m_casual_bottoms='1'   
+
+Ordered Value  logit_pcnt_m_casual_bottoms  Total Frequency
+-------------  ---------------------------  ---------------
+            1  0                                          8
+            2  1                                         10
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: logit_pcnt_m_casual_bottoms
+
+Criterion     Value
+---------  --------
+AIC          31.250
+-2 Log L      9.250
+SC           41.045
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter            Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-------------------  --------  --------------  ---------------  ----------
+Intercept              4.1172          3.7905           1.1798      0.2774
+logit_pcnt_m_knits    -2.0941          2.6285           0.6347      0.4256
+logit_pcnt_m_shirts   -1.8059          2.3572           0.5869      0.4436
+logit_pcnt_w_denim    -1.7254          2.3712           0.5294      0.4668
+logit_pcnt_w_dress     0.9115          3.6194           0.0634      0.8012
+WEB                   -4.1901          3.6187           1.3407      0.2469
+PROD_CATEGORY_COUNT    0.6167          0.8380           0.5416      0.4618
+em_received_ty         0.0019          0.3361           0.0000      0.9954
+dm_received_ty        -0.1846          1.0238           0.0325      0.8569
+profile               -0.0212          1.7704           0.0001      0.9904
+is_redeemer           -1.0846          1.9162           0.3204      0.5714
+
+                          Odds Ratio Estimates                           
+
+Effect               Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+-------------------  --------------  -----------------  -----------------
+logit_pcnt_m_knits            0.123              0.001             21.278
+logit_pcnt_m_shirts           0.164              0.002             16.680
+logit_pcnt_w_denim            0.178              0.002             18.581
+logit_pcnt_w_dress            2.488              0.002           2996.902
+WEB                           0.015              0.000             18.219
+PROD_CATEGORY_COUNT           1.853              0.359              9.574
+em_received_ty                1.002              0.519              1.936
+dm_received_ty                0.831              0.112              6.184
+profile                       0.979              0.030             31.463
+is_redeemer                   0.338              0.008             14.455

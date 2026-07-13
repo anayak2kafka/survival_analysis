@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_standard",
+  "source_file": "Project Program (2).sas",
+  "source_blob_sha": "435aba2be17d237b0f4637a75230254bc4c15b58",
+  "source_commit": "752f642a42721a7f507cd3f05902ac318c7218c3",
+  "notes": "Standardization stage: std_* columns copied from raw contact counts, then PROC STANDARD rescales them to mean 0.5, std 0.5. External CSV replaced by a 10-row inline sample carrying em_received_ty/dm_received_ty/prod_category_count; the copy DATA step and PROC STANDARD run as written."
+}
