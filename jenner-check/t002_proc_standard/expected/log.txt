@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA express
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote express (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA express
+
+
+NOTE: Read 10 rows from express.
+NOTE: Wrote express (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC STANDARD data=work.express
+
+NOTE: Standardized 10 rows, 3 variables.
+NOTE: PROC PRINT data=work.express
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
